@@ -1,0 +1,7 @@
+pytest>=8.0
+
+# Optional: only needed to exercise the LLM-driven negotiation policy
+# (reqmorph.llm_policy). Without it, or without ANTHROPIC_API_KEY set,
+# every agent transparently falls back to the deterministic rule-based
+# policy in reqmorph.policy.
+anthropic>=0.40

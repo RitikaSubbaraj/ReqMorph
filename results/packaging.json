@@ -1,0 +1,1113 @@
+{
+  "scenario_id": "packaging",
+  "deal_recovered_under_shock": true,
+  "calm": {
+    "mutable": {
+      "scenario_id": "packaging-mutable-calm",
+      "outcome": "deal",
+      "rounds_used": 5,
+      "deal_reached": true,
+      "buyer_mutated_requirement": true,
+      "final_offer": {
+        "round_number": 4,
+        "proposer": "buyer",
+        "requirement_snapshot": {
+          "recycled_content_percent": 50.0,
+          "material_grade": "A",
+          "food_contact_certification": "standard"
+        },
+        "price": 0.5105882189086263,
+        "quantity": 20000,
+        "lead_time_days": 17.522875179779913,
+        "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+        "mutated_attributes": [
+          "recycled_content_percent"
+        ]
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.42,
+          "quantity": 20000,
+          "lead_time_days": 14,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6823472737011423,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4580876542722413,
+          "quantity": 20000,
+          "lead_time_days": 15.481186555031606,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.665998139086339,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 70.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.47873919273304555,
+          "quantity": 20000,
+          "lead_time_days": 16.284301939618437,
+          "rationale": "Conceding toward reservation price (round 2/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 70.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.609080388385628,
+          "quantity": 20000,
+          "lead_time_days": 14.0,
+          "rationale": "Quote for requested spec: floor price 0.53, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 60.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4956806773728343,
+          "quantity": 20000,
+          "lead_time_days": 16.943137453388,
+          "rationale": "Conceding toward reservation price (round 3/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 60.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5553464164710259,
+          "quantity": 20000,
+          "lead_time_days": 13.5,
+          "rationale": "Quote for requested spec: floor price 0.49, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 50.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5105882189086263,
+          "quantity": 20000,
+          "lead_time_days": 17.522875179779913,
+          "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        }
+      ]
+    },
+    "baseline": {
+      "scenario_id": "packaging-baseline-calm",
+      "outcome": "deal",
+      "rounds_used": 11,
+      "deal_reached": true,
+      "buyer_mutated_requirement": false,
+      "final_offer": {
+        "round_number": 10,
+        "proposer": "buyer",
+        "requirement_snapshot": {
+          "recycled_content_percent": 80.0,
+          "material_grade": "A",
+          "food_contact_certification": "standard"
+        },
+        "price": 0.5806143063040086,
+        "quantity": 20000,
+        "lead_time_days": 20.24611191182256,
+        "rationale": "Conceding toward reservation price (round 10/12).",
+        "mutated_attributes": []
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.42,
+          "quantity": 20000,
+          "lead_time_days": 14,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6823472737011423,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4580876542722413,
+          "quantity": 20000,
+          "lead_time_days": 15.481186555031606,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.665998139086339,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.47873919273304555,
+          "quantity": 20000,
+          "lead_time_days": 16.284301939618437,
+          "rationale": "Conceding toward reservation price (round 2/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6525861304131729,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4956806773728343,
+          "quantity": 20000,
+          "lead_time_days": 16.943137453388,
+          "rationale": "Conceding toward reservation price (round 3/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6407843266973376,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5105882189086263,
+          "quantity": 20000,
+          "lead_time_days": 17.522875179779913,
+          "rationale": "Conceding toward reservation price (round 4/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.630051484922926,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5241454927289357,
+          "quantity": 20000,
+          "lead_time_days": 18.050102495014166,
+          "rationale": "Conceding toward reservation price (round 5/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6201001817311156,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5367155599185909,
+          "quantity": 20000,
+          "lead_time_days": 18.538938441278532,
+          "rationale": "Conceding toward reservation price (round 6/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6107550504975955,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5485199362135635,
+          "quantity": 20000,
+          "lead_time_days": 18.997997519416362,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6018993122812147,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5597061318553078,
+          "quantity": 20000,
+          "lead_time_days": 19.433016238817526,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5934503414952126,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 4% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5703785160060473,
+          "quantity": 20000,
+          "lead_time_days": 19.848053400235173,
+          "rationale": "Conceding toward reservation price (round 9/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5853470075093266,
+          "quantity": 20000,
+          "lead_time_days": 14.5,
+          "rationale": "Quote for requested spec: floor price 0.57, asking with 3% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5806143063040086,
+          "quantity": 20000,
+          "lead_time_days": 20.24611191182256,
+          "rationale": "Conceding toward reservation price (round 10/12).",
+          "mutated_attributes": []
+        }
+      ]
+    }
+  },
+  "shocked": {
+    "mutable": {
+      "scenario_id": "packaging-mutable-shocked",
+      "outcome": "deal",
+      "rounds_used": 9,
+      "deal_reached": true,
+      "buyer_mutated_requirement": true,
+      "final_offer": {
+        "round_number": 8,
+        "proposer": "buyer",
+        "requirement_snapshot": {
+          "recycled_content_percent": 30.0,
+          "material_grade": "A",
+          "food_contact_certification": "standard"
+        },
+        "price": 0.5597061318553078,
+        "quantity": 20000,
+        "lead_time_days": 19.433016238817526,
+        "rationale": "Conceding toward reservation price (round 8/12).",
+        "mutated_attributes": []
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.42,
+          "quantity": 20000,
+          "lead_time_days": 14,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.955286183181599,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4580876542722413,
+          "quantity": 20000,
+          "lead_time_days": 15.481186555031606,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.9323973947208742,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 70.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.47873919273304555,
+          "quantity": 20000,
+          "lead_time_days": 16.284301939618437,
+          "rationale": "Conceding toward reservation price (round 2/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 70.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.852712543739879,
+          "quantity": 20000,
+          "lead_time_days": 15.799999999999999,
+          "rationale": "Quote for requested spec: floor price 0.74, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 60.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4956806773728343,
+          "quantity": 20000,
+          "lead_time_days": 16.943137453388,
+          "rationale": "Conceding toward reservation price (round 3/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 60.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.777484983059436,
+          "quantity": 20000,
+          "lead_time_days": 15.299999999999999,
+          "rationale": "Quote for requested spec: floor price 0.69, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 50.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5105882189086263,
+          "quantity": 20000,
+          "lead_time_days": 17.522875179779913,
+          "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 50.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.7056576631136768,
+          "quantity": 20000,
+          "lead_time_days": 14.799999999999999,
+          "rationale": "Quote for requested spec: floor price 0.64, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 40.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5241454927289357,
+          "quantity": 20000,
+          "lead_time_days": 18.050102495014166,
+          "rationale": "Conceding toward reservation price (round 5/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 40.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6366361865772786,
+          "quantity": 20000,
+          "lead_time_days": 14.299999999999999,
+          "rationale": "Quote for requested spec: floor price 0.59, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 30.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5367155599185909,
+          "quantity": 20000,
+          "lead_time_days": 18.538938441278532,
+          "rationale": "Conceding toward reservation price (round 6/12). Relaxed 'recycled_content_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "recycled_content_percent"
+          ]
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 30.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.570038047131089,
+          "quantity": 20000,
+          "lead_time_days": 13.799999999999999,
+          "rationale": "Quote for requested spec: floor price 0.53, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 30.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5485199362135635,
+          "quantity": 20000,
+          "lead_time_days": 18.997997519416362,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 30.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.561772691462467,
+          "quantity": 20000,
+          "lead_time_days": 13.799999999999999,
+          "rationale": "Quote for requested spec: floor price 0.53, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 30.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5597061318553078,
+          "quantity": 20000,
+          "lead_time_days": 19.433016238817526,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        }
+      ]
+    },
+    "baseline": {
+      "scenario_id": "packaging-baseline-shocked",
+      "outcome": "no_deal_max_rounds",
+      "rounds_used": 12,
+      "deal_reached": false,
+      "buyer_mutated_requirement": false,
+      "final_offer": null,
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.42,
+          "quantity": 20000,
+          "lead_time_days": 14,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.955286183181599,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4580876542722413,
+          "quantity": 20000,
+          "lead_time_days": 15.481186555031606,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.9323973947208742,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.47873919273304555,
+          "quantity": 20000,
+          "lead_time_days": 16.284301939618437,
+          "rationale": "Conceding toward reservation price (round 2/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.9136205825784417,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.4956806773728343,
+          "quantity": 20000,
+          "lead_time_days": 16.943137453388,
+          "rationale": "Conceding toward reservation price (round 3/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.8970980573762724,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5105882189086263,
+          "quantity": 20000,
+          "lead_time_days": 17.522875179779913,
+          "rationale": "Conceding toward reservation price (round 4/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.882072078892096,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5241454927289357,
+          "quantity": 20000,
+          "lead_time_days": 18.050102495014166,
+          "rationale": "Conceding toward reservation price (round 5/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.8681402544235616,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5367155599185909,
+          "quantity": 20000,
+          "lead_time_days": 18.538938441278532,
+          "rationale": "Conceding toward reservation price (round 6/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.8550570706966335,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5485199362135635,
+          "quantity": 20000,
+          "lead_time_days": 18.997997519416362,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.8426590371937004,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5597061318553078,
+          "quantity": 20000,
+          "lead_time_days": 19.433016238817526,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.8308304780932974,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 4% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5703785160060473,
+          "quantity": 20000,
+          "lead_time_days": 19.848053400235173,
+          "rationale": "Conceding toward reservation price (round 9/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.8194858105130569,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 3% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5806143063040086,
+          "quantity": 20000,
+          "lead_time_days": 20.24611191182256,
+          "rationale": "Conceding toward reservation price (round 10/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.808559504717625,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 1% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.5904726273224432,
+          "quantity": 20000,
+          "lead_time_days": 20.62949106253946,
+          "rationale": "Conceding toward reservation price (round 11/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.7979999999999998,
+          "quantity": 20000,
+          "lead_time_days": 16.299999999999997,
+          "rationale": "Quote for requested spec: floor price 0.80, asking with 0% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "recycled_content_percent": 80.0,
+            "material_grade": "A",
+            "food_contact_certification": "standard"
+          },
+          "price": 0.6,
+          "quantity": 20000,
+          "lead_time_days": 21.0,
+          "rationale": "Conceding toward reservation price (round 12/12).",
+          "mutated_attributes": []
+        }
+      ]
+    }
+  }
+}

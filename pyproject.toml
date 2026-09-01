@@ -1,0 +1,8 @@
+[project]
+name = "reqmorph"
+version = "0.1.0"
+description = "Requirement-Mutable Agentic Negotiation for Multi-Tier Supply Chain Co-Design"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

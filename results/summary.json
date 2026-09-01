@@ -1,0 +1,16 @@
+{
+  "n_scenarios": 3,
+  "deal_recovery_rate": 0.6666666666666666,
+  "calm_market": {
+    "mutable_deal_rate": 1.0,
+    "baseline_deal_rate": 1.0,
+    "mutable_mean_rounds": 5.0,
+    "baseline_mean_rounds": 9.666666666666666
+  },
+  "shocked_market": {
+    "mutable_deal_rate": 0.6666666666666666,
+    "baseline_deal_rate": 0.0,
+    "mutable_mean_rounds": 10.5,
+    "baseline_mean_rounds": null
+  }
+}

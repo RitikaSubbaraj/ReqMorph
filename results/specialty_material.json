@@ -1,0 +1,1170 @@
+{
+  "scenario_id": "specialty_material",
+  "deal_recovered_under_shock": false,
+  "calm": {
+    "mutable": {
+      "scenario_id": "specialty_material-mutable-calm",
+      "outcome": "deal",
+      "rounds_used": 5,
+      "deal_reached": true,
+      "buyer_mutated_requirement": true,
+      "final_offer": {
+        "round_number": 4,
+        "proposer": "buyer",
+        "requirement_snapshot": {
+          "purity_percent": 98.0,
+          "material_grade": "A",
+          "hazmat_classification": "standard"
+        },
+        "price": 9.761437589889956,
+        "quantity": 2000,
+        "lead_time_days": 32.54901824238553,
+        "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+        "mutated_attributes": [
+          "purity_percent"
+        ]
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.0,
+          "quantity": 2000,
+          "lead_time_days": 25,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.4977290130525,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.740593277515803,
+          "quantity": 2000,
+          "lead_time_days": 28.17397118935344,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.198281705370839,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.142150969809219,
+          "quantity": 2000,
+          "lead_time_days": 29.894932727753798,
+          "rationale": "Conceding toward reservation price (round 2/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.210742787729453,
+          "quantity": 2000,
+          "lead_time_days": 24.8,
+          "rationale": "Quote for requested spec: floor price 9.79, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 98.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.471568726694,
+          "quantity": 2000,
+          "lead_time_days": 31.306723114402857,
+          "rationale": "Conceding toward reservation price (round 3/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 98.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.279529619860446,
+          "quantity": 2000,
+          "lead_time_days": 24.1,
+          "rationale": "Quote for requested spec: floor price 9.14, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 98.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.761437589889956,
+          "quantity": 2000,
+          "lead_time_days": 32.54901824238553,
+          "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        }
+      ]
+    },
+    "baseline": {
+      "scenario_id": "specialty_material-baseline-calm",
+      "outcome": "deal",
+      "rounds_used": 9,
+      "deal_reached": true,
+      "buyer_mutated_requirement": false,
+      "final_offer": {
+        "round_number": 9,
+        "proposer": "supplier",
+        "requirement_snapshot": {
+          "purity_percent": 99.5,
+          "material_grade": "A",
+          "hazmat_classification": "standard"
+        },
+        "price": 10.869511517912313,
+        "quantity": 2000,
+        "lead_time_days": 25.5,
+        "rationale": "Quote for requested spec: floor price 10.44, asking with 4% margin.",
+        "mutated_attributes": []
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.0,
+          "quantity": 2000,
+          "lead_time_days": 25,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.4977290130525,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.740593277515803,
+          "quantity": 2000,
+          "lead_time_days": 28.17397118935344,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.198281705370839,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.142150969809219,
+          "quantity": 2000,
+          "lead_time_days": 29.894932727753798,
+          "rationale": "Conceding toward reservation price (round 2/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.952630178093901,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.471568726694,
+          "quantity": 2000,
+          "lead_time_days": 31.306723114402857,
+          "rationale": "Conceding toward reservation price (round 3/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.736470825824918,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.761437589889956,
+          "quantity": 2000,
+          "lead_time_days": 32.54901824238553,
+          "rationale": "Conceding toward reservation price (round 4/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.539890355430432,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.025051247507083,
+          "quantity": 2000,
+          "lead_time_days": 33.67879106074464,
+          "rationale": "Conceding toward reservation price (round 5/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.35762438118043,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.269469220639266,
+          "quantity": 2000,
+          "lead_time_days": 34.72629665988257,
+          "rationale": "Conceding toward reservation price (round 6/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.186460924903328,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.498998759708181,
+          "quantity": 2000,
+          "lead_time_days": 35.70999468446364,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.024261088098037,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.716508119408763,
+          "quantity": 2000,
+          "lead_time_days": 36.642177654608986,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.869511517912313,
+          "quantity": 2000,
+          "lead_time_days": 25.5,
+          "rationale": "Quote for requested spec: floor price 10.44, asking with 4% margin.",
+          "mutated_attributes": []
+        }
+      ]
+    }
+  },
+  "shocked": {
+    "mutable": {
+      "scenario_id": "specialty_material-mutable-shocked",
+      "outcome": "no_deal_max_rounds",
+      "rounds_used": 12,
+      "deal_reached": false,
+      "buyer_mutated_requirement": true,
+      "final_offer": null,
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.0,
+          "quantity": 2000,
+          "lead_time_days": 25,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 21.246139322189247,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.740593277515803,
+          "quantity": 2000,
+          "lead_time_days": 28.17397118935344,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 20.737078899130424,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.142150969809219,
+          "quantity": 2000,
+          "lead_time_days": 29.894932727753798,
+          "rationale": "Conceding toward reservation price (round 2/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 19.05826273914007,
+          "quantity": 2000,
+          "lead_time_days": 28.099999999999998,
+          "rationale": "Quote for requested spec: floor price 16.65, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 98.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.471568726694,
+          "quantity": 2000,
+          "lead_time_days": 31.306723114402857,
+          "rationale": "Conceding toward reservation price (round 3/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 98.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 17.47520035376276,
+          "quantity": 2000,
+          "lead_time_days": 27.4,
+          "rationale": "Quote for requested spec: floor price 15.54, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 98.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.761437589889956,
+          "quantity": 2000,
+          "lead_time_days": 32.54901824238553,
+          "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 98.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 15.96484141585755,
+          "quantity": 2000,
+          "lead_time_days": 26.699999999999996,
+          "rationale": "Quote for requested spec: floor price 14.44, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.025051247507083,
+          "quantity": 2000,
+          "lead_time_days": 33.67879106074464,
+          "rationale": "Conceding toward reservation price (round 5/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 14.51426067470851,
+          "quantity": 2000,
+          "lead_time_days": 25.999999999999996,
+          "rationale": "Quote for requested spec: floor price 13.34, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.269469220639266,
+          "quantity": 2000,
+          "lead_time_days": 34.72629665988257,
+          "rationale": "Conceding toward reservation price (round 6/12). Relaxed 'purity_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "purity_percent"
+          ]
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 13.115161084369419,
+          "quantity": 2000,
+          "lead_time_days": 25.299999999999997,
+          "rationale": "Quote for requested spec: floor price 12.24, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.498998759708181,
+          "quantity": 2000,
+          "lead_time_days": 35.70999468446364,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.924995758459769,
+          "quantity": 2000,
+          "lead_time_days": 25.299999999999997,
+          "rationale": "Quote for requested spec: floor price 12.24, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.716508119408763,
+          "quantity": 2000,
+          "lead_time_days": 36.642177654608986,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.743565227897195,
+          "quantity": 2000,
+          "lead_time_days": 25.299999999999997,
+          "rationale": "Quote for requested spec: floor price 12.24, asking with 4% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.924026700117587,
+          "quantity": 2000,
+          "lead_time_days": 37.531543000503945,
+          "rationale": "Conceding toward reservation price (round 9/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.569556792831854,
+          "quantity": 2000,
+          "lead_time_days": 25.299999999999997,
+          "rationale": "Quote for requested spec: floor price 12.24, asking with 3% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.12305595591128,
+          "quantity": 2000,
+          "lead_time_days": 38.384525525334055,
+          "rationale": "Conceding toward reservation price (round 10/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.401965335518463,
+          "quantity": 2000,
+          "lead_time_days": 25.299999999999997,
+          "rationale": "Quote for requested spec: floor price 12.24, asking with 1% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.31474553126973,
+          "quantity": 2000,
+          "lead_time_days": 39.206052276870274,
+          "rationale": "Conceding toward reservation price (round 11/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 12.24,
+          "quantity": 2000,
+          "lead_time_days": 25.299999999999997,
+          "rationale": "Quote for requested spec: floor price 12.24, asking with 0% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 97.0,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.5,
+          "quantity": 2000,
+          "lead_time_days": 40.0,
+          "rationale": "Conceding toward reservation price (round 12/12).",
+          "mutated_attributes": []
+        }
+      ]
+    },
+    "baseline": {
+      "scenario_id": "specialty_material-baseline-shocked",
+      "outcome": "no_deal_max_rounds",
+      "rounds_used": 12,
+      "deal_reached": false,
+      "buyer_mutated_requirement": false,
+      "final_offer": null,
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.0,
+          "quantity": 2000,
+          "lead_time_days": 25,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 21.246139322189247,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 8.740593277515803,
+          "quantity": 2000,
+          "lead_time_days": 28.17397118935344,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 20.737078899130424,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.142150969809219,
+          "quantity": 2000,
+          "lead_time_days": 29.894932727753798,
+          "rationale": "Conceding toward reservation price (round 2/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 20.31947130275963,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.471568726694,
+          "quantity": 2000,
+          "lead_time_days": 31.306723114402857,
+          "rationale": "Conceding toward reservation price (round 3/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 19.95200040390236,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 9.761437589889956,
+          "quantity": 2000,
+          "lead_time_days": 32.54901824238553,
+          "rationale": "Conceding toward reservation price (round 4/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 19.61781360423173,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.025051247507083,
+          "quantity": 2000,
+          "lead_time_days": 33.67879106074464,
+          "rationale": "Conceding toward reservation price (round 5/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 19.307961448006733,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.269469220639266,
+          "quantity": 2000,
+          "lead_time_days": 34.72629665988257,
+          "rationale": "Conceding toward reservation price (round 6/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 19.016983572335654,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.498998759708181,
+          "quantity": 2000,
+          "lead_time_days": 35.70999468446364,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 18.74124384976666,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.716508119408763,
+          "quantity": 2000,
+          "lead_time_days": 36.642177654608986,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 18.47816958045093,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 4% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 10.924026700117587,
+          "quantity": 2000,
+          "lead_time_days": 37.531543000503945,
+          "rationale": "Conceding toward reservation price (round 9/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 18.225857349606184,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 3% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.12305595591128,
+          "quantity": 2000,
+          "lead_time_days": 38.384525525334055,
+          "rationale": "Conceding toward reservation price (round 10/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 17.98284973650177,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 1% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.31474553126973,
+          "quantity": 2000,
+          "lead_time_days": 39.206052276870274,
+          "rationale": "Conceding toward reservation price (round 11/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 17.747999999999998,
+          "quantity": 2000,
+          "lead_time_days": 28.799999999999997,
+          "rationale": "Quote for requested spec: floor price 17.75, asking with 0% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "purity_percent": 99.5,
+            "material_grade": "A",
+            "hazmat_classification": "standard"
+          },
+          "price": 11.5,
+          "quantity": 2000,
+          "lead_time_days": 40.0,
+          "rationale": "Conceding toward reservation price (round 12/12).",
+          "mutated_attributes": []
+        }
+      ]
+    }
+  }
+}

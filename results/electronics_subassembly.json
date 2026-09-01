@@ -1,0 +1,1157 @@
+{
+  "scenario_id": "electronics_subassembly",
+  "deal_recovered_under_shock": true,
+  "calm": {
+    "mutable": {
+      "scenario_id": "electronics_subassembly-mutable-calm",
+      "outcome": "deal",
+      "rounds_used": 5,
+      "deal_reached": true,
+      "buyer_mutated_requirement": true,
+      "final_offer": {
+        "round_number": 4,
+        "proposer": "buyer",
+        "requirement_snapshot": {
+          "tolerance_percent": 2.1999999999999997,
+          "material_grade": "A",
+          "rohs_compliance_level": "standard"
+        },
+        "price": 17.013071531302806,
+        "quantity": 500,
+        "lead_time_days": 25.529410945431316,
+        "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+        "mutated_attributes": [
+          "tolerance_percent"
+        ]
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.0,
+          "quantity": 500,
+          "lead_time_days": 21,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 20.7816643358804,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.846392317160918,
+          "quantity": 500,
+          "lead_time_days": 22.904382713612065,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 20.283732797436567,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.4,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.30531539406768,
+          "quantity": 500,
+          "lead_time_days": 23.936959636652276,
+          "rationale": "Conceding toward reservation price (round 2/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.4,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.10589007778075,
+          "quantity": 500,
+          "lead_time_days": 21.6,
+          "rationale": "Quote for requested spec: floor price 16.69, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.7999999999999998,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.68179283050743,
+          "quantity": 500,
+          "lead_time_days": 24.784033868641714,
+          "rationale": "Conceding toward reservation price (round 3/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.7999999999999998,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.004915397165888,
+          "quantity": 500,
+          "lead_time_days": 21.2,
+          "rationale": "Quote for requested spec: floor price 16.02, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.1999999999999997,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.013071531302806,
+          "quantity": 500,
+          "lead_time_days": 25.529410945431316,
+          "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        }
+      ]
+    },
+    "baseline": {
+      "scenario_id": "electronics_subassembly-baseline-calm",
+      "outcome": "deal",
+      "rounds_used": 9,
+      "deal_reached": true,
+      "buyer_mutated_requirement": false,
+      "final_offer": {
+        "round_number": 8,
+        "proposer": "buyer",
+        "requirement_snapshot": {
+          "tolerance_percent": 1.0,
+          "material_grade": "A",
+          "rohs_compliance_level": "standard"
+        },
+        "price": 18.104580707895728,
+        "quantity": 500,
+        "lead_time_days": 27.98530659276539,
+        "rationale": "Conceding toward reservation price (round 8/12).",
+        "mutated_attributes": []
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.0,
+          "quantity": 500,
+          "lead_time_days": 21,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 20.7816643358804,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.846392317160918,
+          "quantity": 500,
+          "lead_time_days": 22.904382713612065,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 20.283732797436567,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.30531539406768,
+          "quantity": 500,
+          "lead_time_days": 23.936959636652276,
+          "rationale": "Conceding toward reservation price (round 2/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.87525477889944,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.68179283050743,
+          "quantity": 500,
+          "lead_time_days": 24.784033868641714,
+          "rationale": "Conceding toward reservation price (round 3/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.515817388536455,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.013071531302806,
+          "quantity": 500,
+          "lead_time_days": 25.529410945431316,
+          "rationale": "Conceding toward reservation price (round 4/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.188936453091216,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.31434428286524,
+          "quantity": 500,
+          "lead_time_days": 26.207274636446783,
+          "rationale": "Conceding toward reservation price (round 5/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.885858166407306,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.59367910930202,
+          "quantity": 500,
+          "lead_time_days": 26.835777995929543,
+          "rationale": "Conceding toward reservation price (round 6/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.601241537961855,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.855998582523636,
+          "quantity": 500,
+          "lead_time_days": 27.425996810678182,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.331529931933133,
+          "quantity": 500,
+          "lead_time_days": 22.0,
+          "rationale": "Quote for requested spec: floor price 17.36, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.104580707895728,
+          "quantity": 500,
+          "lead_time_days": 27.98530659276539,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        }
+      ]
+    }
+  },
+  "shocked": {
+    "mutable": {
+      "scenario_id": "electronics_subassembly-mutable-shocked",
+      "outcome": "deal",
+      "rounds_used": 12,
+      "deal_reached": true,
+      "buyer_mutated_requirement": true,
+      "final_offer": {
+        "round_number": 12,
+        "proposer": "supplier",
+        "requirement_snapshot": {
+          "tolerance_percent": 3.0,
+          "material_grade": "A",
+          "rohs_compliance_level": "standard"
+        },
+        "price": 18.900000000000002,
+        "quantity": 500,
+        "lead_time_days": 23.0,
+        "rationale": "Quote for requested spec: floor price 18.90, asking with 0% margin.",
+        "mutated_attributes": []
+      },
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.0,
+          "quantity": 500,
+          "lead_time_days": 21,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 28.055246853438547,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.846392317160918,
+          "quantity": 500,
+          "lead_time_days": 22.904382713612065,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 27.38303927653937,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.4,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.30531539406768,
+          "quantity": 500,
+          "lead_time_days": 23.936959636652276,
+          "rationale": "Conceding toward reservation price (round 2/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.4,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 25.792951605004017,
+          "quantity": 500,
+          "lead_time_days": 24.6,
+          "rationale": "Quote for requested spec: floor price 22.53, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.7999999999999998,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.68179283050743,
+          "quantity": 500,
+          "lead_time_days": 24.784033868641714,
+          "rationale": "Conceding toward reservation price (round 3/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.7999999999999998,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 24.306635786173953,
+          "quantity": 500,
+          "lead_time_days": 24.2,
+          "rationale": "Quote for requested spec: floor price 21.62, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.1999999999999997,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.013071531302806,
+          "quantity": 500,
+          "lead_time_days": 25.529410945431316,
+          "rationale": "Conceding toward reservation price (round 4/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.1999999999999997,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 22.89673417418852,
+          "quantity": 500,
+          "lead_time_days": 23.8,
+          "rationale": "Quote for requested spec: floor price 20.71, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.5999999999999996,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.31434428286524,
+          "quantity": 500,
+          "lead_time_days": 26.207274636446783,
+          "rationale": "Conceding toward reservation price (round 5/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.5999999999999996,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 21.548154946639567,
+          "quantity": 500,
+          "lead_time_days": 23.4,
+          "rationale": "Quote for requested spec: floor price 19.81, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.9999999999999996,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.59367910930202,
+          "quantity": 500,
+          "lead_time_days": 26.835777995929543,
+          "rationale": "Conceding toward reservation price (round 6/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 2.9999999999999996,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 20.251351674393955,
+          "quantity": 500,
+          "lead_time_days": 23.0,
+          "rationale": "Quote for requested spec: floor price 18.90, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.855998582523636,
+          "quantity": 500,
+          "lead_time_days": 27.425996810678182,
+          "rationale": "Conceding toward reservation price (round 7/12). Relaxed 'tolerance_percent' to fit supplier's revealed capability.",
+          "mutated_attributes": [
+            "tolerance_percent"
+          ]
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.957714038798173,
+          "quantity": 500,
+          "lead_time_days": 23.0,
+          "rationale": "Quote for requested spec: floor price 18.90, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.104580707895728,
+          "quantity": 500,
+          "lead_time_days": 27.98530659276539,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.677563954841258,
+          "quantity": 500,
+          "lead_time_days": 23.0,
+          "rationale": "Quote for requested spec: floor price 18.90, asking with 4% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.341744800134386,
+          "quantity": 500,
+          "lead_time_days": 28.518925800302366,
+          "rationale": "Conceding toward reservation price (round 9/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.408874459519776,
+          "quantity": 500,
+          "lead_time_days": 23.0,
+          "rationale": "Quote for requested spec: floor price 18.90, asking with 3% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.569206806755748,
+          "quantity": 500,
+          "lead_time_days": 29.030715315200432,
+          "rationale": "Conceding toward reservation price (round 10/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.150093532785863,
+          "quantity": 500,
+          "lead_time_days": 23.0,
+          "rationale": "Quote for requested spec: floor price 18.90, asking with 1% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.788280607165408,
+          "quantity": 500,
+          "lead_time_days": 29.523631366122167,
+          "rationale": "Conceding toward reservation price (round 11/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 3.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.900000000000002,
+          "quantity": 500,
+          "lead_time_days": 23.0,
+          "rationale": "Quote for requested spec: floor price 18.90, asking with 0% margin.",
+          "mutated_attributes": []
+        }
+      ]
+    },
+    "baseline": {
+      "scenario_id": "electronics_subassembly-baseline-shocked",
+      "outcome": "no_deal_max_rounds",
+      "rounds_used": 12,
+      "deal_reached": false,
+      "buyer_mutated_requirement": false,
+      "final_offer": null,
+      "transcript": [
+        {
+          "round_number": 0,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.0,
+          "quantity": 500,
+          "lead_time_days": 21,
+          "rationale": "Opening offer at ideal spec, target price, and target lead time.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 28.055246853438547,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 20% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 1,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 15.846392317160918,
+          "quantity": 500,
+          "lead_time_days": 22.904382713612065,
+          "rationale": "Conceding toward reservation price (round 1/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 27.38303927653937,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 17% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 2,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.30531539406768,
+          "quantity": 500,
+          "lead_time_days": 23.936959636652276,
+          "rationale": "Conceding toward reservation price (round 2/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 26.831593951514247,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 14% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 3,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 16.68179283050743,
+          "quantity": 500,
+          "lead_time_days": 24.784033868641714,
+          "rationale": "Conceding toward reservation price (round 3/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 26.346353474524218,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 12% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 4,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.013071531302806,
+          "quantity": 500,
+          "lead_time_days": 25.529410945431316,
+          "rationale": "Conceding toward reservation price (round 4/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 25.905064211673146,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 11% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 5,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.31434428286524,
+          "quantity": 500,
+          "lead_time_days": 26.207274636446783,
+          "rationale": "Conceding toward reservation price (round 5/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 25.49590852464987,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 9% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 6,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.59367910930202,
+          "quantity": 500,
+          "lead_time_days": 26.835777995929543,
+          "rationale": "Conceding toward reservation price (round 6/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 25.111676076248507,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 7% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 7,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 17.855998582523636,
+          "quantity": 500,
+          "lead_time_days": 27.425996810678182,
+          "rationale": "Conceding toward reservation price (round 7/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 24.747565408109736,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 6% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 8,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.104580707895728,
+          "quantity": 500,
+          "lead_time_days": 27.98530659276539,
+          "rationale": "Conceding toward reservation price (round 8/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 24.400179304003164,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 4% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 9,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.341744800134386,
+          "quantity": 500,
+          "lead_time_days": 28.518925800302366,
+          "rationale": "Conceding toward reservation price (round 9/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 24.067004329804522,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 3% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 10,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.569206806755748,
+          "quantity": 500,
+          "lead_time_days": 29.030715315200432,
+          "rationale": "Conceding toward reservation price (round 10/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 23.746115980654473,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 1% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 11,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 18.788280607165408,
+          "quantity": 500,
+          "lead_time_days": 29.523631366122167,
+          "rationale": "Conceding toward reservation price (round 11/12).",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "supplier",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 23.436000000000003,
+          "quantity": 500,
+          "lead_time_days": 25.0,
+          "rationale": "Quote for requested spec: floor price 23.44, asking with 0% margin.",
+          "mutated_attributes": []
+        },
+        {
+          "round_number": 12,
+          "proposer": "buyer",
+          "requirement_snapshot": {
+            "tolerance_percent": 1.0,
+            "material_grade": "A",
+            "rohs_compliance_level": "standard"
+          },
+          "price": 19.0,
+          "quantity": 500,
+          "lead_time_days": 30.0,
+          "rationale": "Conceding toward reservation price (round 12/12).",
+          "mutated_attributes": []
+        }
+      ]
+    }
+  }
+}
